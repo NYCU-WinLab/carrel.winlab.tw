@@ -30,6 +30,7 @@ export default function Page() {
           <h1 className="text-title font-medium">Carrel</h1>
           <p className="text-muted-foreground">
             跟 Claude 說要什麼機器，拿回 SSH 指令和網址。
+            <br />像 Cloud Run 和 EC2，跑在 WinLab 自己的機器上。
           </p>
         </header>
 
