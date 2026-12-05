@@ -20,7 +20,7 @@ export default function Page() {
         { label: "狀態", href: "#status", tip: "叢集用量與每人分配" },
         {
           label: "GitHub",
-          href: "https://github.com/NYCU-WinLab/carrel",
+          href: "https://github.com/zyx-tw/carrel",
           tip: "原始碼與文件",
         },
       ]}

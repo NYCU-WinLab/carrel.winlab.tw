@@ -17,7 +17,7 @@
 - A figure of the 8 machines each member gets, drawn as a row of study carrels.
 - The install steps: `/plugins`, the `claudeai-nycu-winlab-marketplace`, the `infrastructure` plugin, then `/mcp` sign-in.
 
-Carrel itself lives in [NYCU-WinLab/carrel](https://github.com/NYCU-WinLab/carrel).
+Carrel itself lives in [zyx-tw/carrel](https://github.com/zyx-tw/carrel).
 
 ## Quick start
 
