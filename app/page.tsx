@@ -19,9 +19,9 @@ export default function Page() {
         { label: "安裝", href: "#install", tip: "在 Claude Code 裝好 Carrel" },
         { label: "狀態", href: "#status", tip: "叢集用量與每人分配" },
         {
-          label: "GitHub",
-          href: "https://github.com/zyx-tw/carrel",
-          tip: "原始碼與文件",
+          label: "文件",
+          href: "https://carrel.zyx.tw/docs",
+          tip: "Carrel 說明文件",
         },
       ]}
     >
